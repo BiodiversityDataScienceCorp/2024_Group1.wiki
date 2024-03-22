@@ -1,0 +1,1 @@
+[Group 1 methods document ](https://docs.google.com/document/d/19XCfOXHXR7l83_Gs4MkRmjlDEQ72EVn6JABH6bmfTyw/edit)
